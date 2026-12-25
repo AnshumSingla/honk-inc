@@ -8,16 +8,6 @@ This is an original game. "Goose causing trouble" brings *Untitled Goose Game* t
 
 Scan a QR code, type a name, and you are a goose. Your sticky note lists three acts of sabotage. The humans want you out, and the other geese want what is in your beak. One 8-hour workday passes in 3 minutes.
 
-## Design goals
-
-| Goal | What it means in the game |
-|---|---|
-| Learnable in 15 seconds | One joystick, two buttons |
-| Funny in the same room | Phones really honk, events hit everyone at once, awards at the end |
-| Players affect each other | You can make any goose drop its loot |
-| Nobody sits out | No elimination, in a round or in a tournament |
-| No friction | No install, no account |
-
 ## Requirement: runs on low-end phones
 
 This comes first. If a feature breaks one of these limits, the feature is simplified or dropped.
@@ -40,14 +30,6 @@ How we stay within them:
 - **Lite mode** switches on by itself if the frame rate drops: lower resolution, 30 frames per second, fewer animations. Players can also turn it on.
 - Updates are kept small, and movement is smoothed on the phone so weak Wi-Fi looks less jumpy.
 
-## Controls (portrait, two thumbs)
-
-- **Joystick** (left): waddle.
-- **GRAB** (right): pick up, drop, or use whatever is in front of you.
-- **HONK** (right): 3-second cooldown.
-
-The camera follows your goose. A small minimap and edge arrows point to your tasks. Once you pick something up, a dotted trail and a labelled arrow lead you through the doors to where it can be banked.
-
 ## Honk: one button, three uses
 
 1. **Startles geese** in a short cone in front of you. They drop what they carry.
@@ -55,49 +37,6 @@ The camera follows your goose. A small minimap and edge arrows point to your tas
 3. **Ruins presentations.** Honk in the meeting room while slides are up to score.
 
 The catch: honking to steal from a rival also calls the humans to you.
-
-## Sabotage tasks
-
-| Task | How it works | Points | Risk |
-|---|---|---|---|
-| Steal someone's lunch | Take it from the pantry or a desk, then stand still 3s to eat it | 20 | You can't move while eating |
-| Drag a keyboard away | Drag it until the cable snaps, take it to a nest, stand still 1.5s | 30 | Very slow until it snaps |
-| Hide important documents | Carry them to a plant, printer or sofa and stand still 2s | 30 | The admin chases if you're seen |
-| Honk during a presentation | Be in the meeting room during a slot | 40 | The presenter chases you out |
-| Steal the manager's laptop | Get it from the manager's cabin to a nest, stand still 1.5s | 80 | Heavy, and the manager runs after you |
-
-- Your note holds **3 tasks**. A finished one is replaced by a new one.
-- Chaos that is not on your note scores **half**.
-- **Streak:** each task finished without being caught adds +0.25x, up to 2x.
-- **Nests** are two drop points at opposite ends of the office, shared by everyone, so they are good places for an ambush.
-
-## Humans (run by the server)
-
-- **Manager:** guards the laptop, chases whoever touches it.
-- **Office admin and security:** patrol different halves, chase geese seen carrying loot, and take dropped things back.
-- **Presenter:** appears in the meeting room during slots.
-
-Getting caught means you are shooed out of the front door: you drop your item, lose your streak and return after 3 seconds. You get 2 seconds of immunity after being startled or respawning.
-
-## The office calendar
-
-The HUD shows office time instead of a countdown.
-
-| Office time | Round time | Event |
-|---|---|---|
-| 09:00 | 0:00 | Clock in. Geese enter. |
-| 10:00 | 0:22 | **Stand-up:** first presentation slot |
-| 12:00 | 1:07 | **Lunch rush:** lunches everywhere, double points |
-| 14:00 | 1:52 | **Coffee break:** the manager leaves the laptop alone |
-| 15:00 | 2:15 | **Quarterly review:** second presentation slot, double points |
-| 16:00 | 2:37 | **Crunch time:** everything scores double |
-| 17:00 | 3:00 | Home time. Results. |
-
-Where two doubles overlap, the score is still doubled only once.
-
-## End of round
-
-A ranked scoreboard, then one award for each goose that earns one: Employee of the Month (winner), Lunch Bandit, Loudest Colleague, HR's Most Wanted (caught most), Paper Shredder (most documents), IT Ticket (most keyboards).
 
 ## Playing together
 
@@ -129,16 +68,6 @@ The link has to work in the browsers built into chat apps as well as in Chrome a
 5. **Final:** the top 8 play the *Board Meeting* (with fewer than 12 geese, the top half). Everyone else plays a last round in their own groups at the same time.
 
 Rounds 1 and 2 award placement points (1st = 10, 2nd = 8, then 6, 5, 4, 3, 2, 1), with raw score breaking ties, so a quiet office and a wild one count the same. A score of zero earns no points. The winner of the final is champion. About 12 minutes in total.
-
-## Look and sound
-
-- A chunky office in **2D with a slightly tilted view**, drawn in code on a canvas. No 3D library and no image assets.
-- Desks and walls show a front side, geese have simple oval shadows and waddle, and whatever is nearer the bottom of the screen is drawn in front.
-- Tall furniture can partly hide a goose, but its name tag stays visible.
-- If this runs late, we fall back to a flat top-down view. Game rules are the same either way.
-- Each goose gets a colour and a prop (tie, lanyard, headphones, party hat) and a name tag.
-- The interface is office stationery: sticky-note tasks, calendar pop-ups for events, an awards "email".
-- Sounds are synthesised in the browser, with a mute button.
 
 ## How it is built
 
@@ -174,17 +103,6 @@ Phones never decide who got an item. They send a request, and the server, which 
 A player with a faster connection still has a small edge. We accept that and don't rewind the game to make up for lag.
 
 Before submitting: a load test with 64 simulated geese, and a playtest on real phones.
-
-## Build order (deadline: Sat 26 Dec, 12:00 IST)
-
-1. **Core:** lobby with share link, join, move, grab, honk, one map, scores, timer.
-2. **Deploy** this early and try it on real phones, including the weakest one available. Check the limits above again after each later step.
-3. **The fun:** all five tasks, humans, calendar, awards.
-4. **Tournament** and big screen.
-5. **Polish:** sound, animation, README, load test.
-
-**Cut first if time runs short:** prop choices, extra awards, the big-screen map (keep scores), streaks.
-**Never cut:** low-end phone support, phone controls, share link, team play, tournament, live link.
 
 ## Left out on purpose
 

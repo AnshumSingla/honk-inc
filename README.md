@@ -84,7 +84,7 @@ test         rule and lobby tests
 - Anyone with a lobby link can join. The host can remove people and lock the lobby, but someone removed could rejoin from another browser until it is locked.
 - No accounts, history or all-time leaderboard.
 
-The full game design is in [DESIGN.md](DESIGN.md).
+More on the design is in [DESIGN.md](DESIGN.md).
 
 ## Licence
 
