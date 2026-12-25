@@ -646,5 +646,5 @@
 <text x="1279" y="2993" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="263">Not yet measured</text>
 <circle cx="1283" cy="3016" r="2.5" fill="#854d0e"/>
 <text x="1291" y="3020" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Frame rate on real low-end phones.</text>
-<text x="1291" y="3038" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Tested so far with up to 64 players,</text>
-<text x="1291" y="3056" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">on one laptop.</text></svg>
+<text x="1291" y="3038" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Tested so far with up to 64 simulated</text>
+<text x="1291" y="3056" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">players.</text></svg>

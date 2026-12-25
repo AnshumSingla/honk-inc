@@ -2,7 +2,9 @@
 
 A multiplayer office game played on phones. Everyone is a goose, and one 9-to-5 workday passes in 3 minutes: steal the manager's laptop, honk during the stand-up, eat someone's lunch.
 
-**Live link:** _add after deploying_
+**Live link:** https://honk-inc.onrender.com
+
+It runs on free hosting, so if nobody has visited for a while the first load can take up to a minute.
 
 ## How to play
 
@@ -65,6 +67,8 @@ On a development laptop, server and bots on the same machine:
 | Data while playing, 8 per office | 6.9 KB/s per phone | under 20 KB/s |
 | 64-player tournament | 20 updates per second to every phone | 20 |
 | Slowest server tick | about 14 ms | 50 ms budget |
+
+The live free server also kept 20 updates a second with 64 bots, at about 125 ms ping from the test laptop.
 
 Frame rate on real low-end phones has not been measured yet.
 
