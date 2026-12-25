@@ -1,0 +1,429 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+[hidden] {
+  display: none !important;
+}
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #1f2937;
+  background: #dfe7ec;
+  overscroll-behavior: none;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button {
+  min-height: 46px;
+  padding: 0 16px;
+  border: 2px solid #1f2937;
+  border-radius: 10px;
+  background: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+button.big {
+  width: 100%;
+  background: #f26b1d;
+  color: #fff;
+}
+button.go {
+  background: #1a7f4b;
+}
+input:not([type='checkbox']) {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 12px;
+  border: 2px solid #9aa5b1;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.page {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 16px 12px calc(24px + env(safe-area-inset-bottom));
+}
+.card {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  background: #fff;
+  border: 2px solid #1f2937;
+  border-radius: 14px;
+}
+.card > * + *,
+form > * + * {
+  margin-top: 12px;
+}
+h1 {
+  font-size: 34px;
+  letter-spacing: -1px;
+  text-align: center;
+}
+h2 {
+  font-size: 30px;
+  text-align: center;
+}
+#lobbyCode {
+  font-size: 46px;
+  letter-spacing: 8px;
+  margin-top: 0;
+}
+h3 {
+  font-size: 17px;
+}
+.tag,
+.small {
+  text-align: center;
+  color: #52606d;
+}
+.small {
+  font-size: 13px;
+}
+.link {
+  word-break: break-all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+.invite,
+.format {
+  text-align: center;
+  font-weight: 700;
+}
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+}
+.row {
+  display: flex;
+}
+.row > * + * {
+  margin-left: 8px;
+}
+.row .big {
+  flex: 1;
+}
+#code {
+  text-transform: uppercase;
+  letter-spacing: 6px;
+}
+.error {
+  color: #b42318;
+  text-align: center;
+  font-weight: 700;
+}
+#qr {
+  display: block;
+  margin: 12px auto 0;
+  image-rendering: pixelated;
+}
+#players,
+#awards,
+.rules {
+  list-style: none;
+}
+#players li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 4px;
+  border-bottom: 1px solid #e4e7eb;
+  font-weight: 700;
+}
+#players li.away {
+  opacity: 0.45;
+}
+#players button {
+  min-height: 34px;
+  padding: 0 10px;
+  font-size: 12px;
+}
+.check {
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+}
+.check input {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+.rules {
+  font-size: 14px;
+}
+.rules li {
+  margin-top: 8px;
+}
+summary {
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 32px;
+}
+a {
+  color: #1d4ed8;
+}
+
+#rows,
+#standings {
+  padding-left: 28px;
+}
+#rows li,
+#standings li {
+  padding: 5px 0;
+  border-bottom: 1px solid #e4e7eb;
+}
+#rows li span,
+#standings li span {
+  float: right;
+  font-weight: 700;
+}
+li.mine {
+  background: #fff3c4;
+  font-weight: 700;
+}
+#awards li {
+  margin-top: 6px;
+  padding: 8px 10px;
+  border: 2px dashed #f26b1d;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.champion {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 800;
+  color: #b45309;
+}
+
+#game {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+#world {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+#top {
+  position: absolute;
+  top: calc(6px + env(safe-area-inset-top));
+  left: 6px;
+  right: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  pointer-events: none;
+}
+#note {
+  background: #ffec8b;
+  padding: 6px 8px;
+  border-radius: 2px 2px 12px 2px;
+  border: 1px solid #d4b106;
+  font-size: 12px;
+  font-weight: 700;
+  max-width: 62%;
+}
+#note:empty {
+  display: none;
+}
+#tasks {
+  list-style: none;
+}
+#tasks li {
+  line-height: 1.5;
+  white-space: nowrap;
+}
+#tasks b {
+  color: #9a3412;
+  margin-left: 6px;
+}
+#clockBox {
+  margin-left: auto;
+  text-align: right;
+  background: rgba(255, 255, 255, 0.92);
+  border: 2px solid #1f2937;
+  border-radius: 10px;
+  padding: 2px 10px;
+}
+#clock {
+  font-size: 22px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+#score {
+  font-size: 13px;
+  font-weight: 700;
+}
+#banner {
+  position: absolute;
+  top: 30%;
+  left: 16px;
+  right: 16px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 800;
+  color: #fff;
+  text-shadow: 0 2px 0 #1f2937, 0 0 6px #1f2937;
+  pointer-events: none;
+}
+#hint {
+  position: absolute;
+  left: 12px;
+  right: 116px;
+  top: calc(104px + env(safe-area-inset-top));
+  text-align: center;
+  pointer-events: none;
+  font-weight: 800;
+  color: #fff;
+  text-shadow: 0 0 4px #1f2937, 0 1px 0 #1f2937;
+}
+#pad {
+  position: absolute;
+  right: 10px;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  display: flex;
+  align-items: flex-end;
+}
+#pad button {
+  border-radius: 50%;
+  width: 78px;
+  height: 78px;
+  padding: 0;
+  margin-left: 10px;
+  touch-action: none;
+}
+#honk {
+  width: 92px !important;
+  height: 92px !important;
+  background: #f26b1d;
+  color: #fff;
+  margin-bottom: 24px;
+}
+#honk.cooling {
+  background: #b8c2cc;
+}
+#stick {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  margin: -55px 0 0 -55px;
+  border-radius: 50%;
+  background: rgba(31, 41, 55, 0.18);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  pointer-events: none;
+}
+#stick div {
+  position: absolute;
+  left: 31px;
+  top: 31px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+}
+#tools {
+  position: absolute;
+  left: 6px;
+  bottom: calc(4px + env(safe-area-inset-bottom));
+  display: flex;
+}
+#tools button {
+  min-height: 30px;
+  padding: 0 8px;
+  margin-right: 6px;
+  font-size: 11px;
+  border-width: 1px;
+  opacity: 0.85;
+}
+
+/* Watching: the big screen, or a late arrival. */
+#board {
+  position: absolute;
+  top: 70px;
+  right: 6px;
+  min-width: 150px;
+  background: rgba(255, 255, 255, 0.93);
+  border: 2px solid #1f2937;
+  border-radius: 10px;
+  padding: 6px 10px;
+  font-size: 14px;
+  font-weight: 700;
+  pointer-events: none;
+}
+#board div {
+  display: flex;
+  justify-content: space-between;
+}
+#board div span + span {
+  margin-left: 12px;
+}
+#watchBar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(44px + env(safe-area-inset-bottom));
+  text-align: center;
+}
+#watchBar span {
+  display: inline-block;
+  margin: 0 6px;
+  padding: 4px 10px;
+  background: #fff;
+  border-radius: 8px;
+  font-weight: 700;
+}
+#watchBar button {
+  min-height: 34px;
+}
+#offline {
+  position: fixed;
+  top: 40%;
+  left: 20%;
+  right: 20%;
+  z-index: 10;
+  padding: 14px;
+  text-align: center;
+  background: #1f2937;
+  color: #fff;
+  border-radius: 10px;
+}
+
+/* A projector gets bigger type and a wider card. */
+body.screen .card {
+  max-width: 640px;
+}
+body.screen #board {
+  font-size: 20px;
+}
+body.screen #clock {
+  font-size: 34px;
+}
+body.screen #stick {
+  display: none;
+}
+body.screen #watchBar {
+  bottom: auto;
+  top: 8px;
+}

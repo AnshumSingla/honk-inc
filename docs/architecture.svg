@@ -1,0 +1,650 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="3125" viewBox="0 0 1600 3125" font-family="'Segoe UI', system-ui, -apple-system, Roboto, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2937"/></marker></defs><rect width="1600" height="3125" fill="#ffffff"/><text x="800" y="46" font-size="32" fill="#1f2937" font-weight="700" text-anchor="middle">HONK, Inc. — how the whole system works</text>
+<text x="800" y="74" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">Each box is one part: what it uses, what happens there, and why. Phones draw and ask; the server decides.</text>
+<rect x="30" y="96" width="1540" height="696" rx="16" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="48" y="128" font-size="23" fill="#1d4ed8" font-weight="700" text-anchor="start">1 · FRONTEND — the browser on each phone (and the optional big screen)</text>
+<text x="48" y="151" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="1500">TypeScript, built by Vite into one HTML file, one CSS file and one script: about 26 KB compressed. No UI framework, game engine, images or audio files.</text>
+<rect x="46" y="164" width="364" height="270" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="46" y="164" width="364" height="35" rx="10" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<rect x="46" y="189" width="364" height="10" rx="0" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<text x="58" y="188" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">A. Build and delivery</text>
+<text x="58" y="219" font-size="13" fill="#1d4ed8" font-weight="700" text-anchor="start" data-fit="340">Vite 8 + TypeScript</text>
+<circle cx="62" cy="236" r="2.5" fill="#1d4ed8"/>
+<text x="70" y="240" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Compiles down to what iOS 14 and Chrome 80</text>
+<text x="70" y="258" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">understand</text>
+<circle cx="62" cy="275" r="2.5" fill="#1d4ed8"/>
+<text x="70" y="279" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Hashed file names, so phones cache them for a</text>
+<text x="70" y="297" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">year</text>
+<circle cx="62" cy="314" r="2.5" fill="#1d4ed8"/>
+<text x="70" y="318" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Routes: / , /join/CODE , /screen/CODE</text>
+<rect x="54" y="376" width="348" height="50" rx="6" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+<text x="62" y="396" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: a QR scan must open in a second on a weak</text>
+<text x="62" y="414" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">phone and office Wi-Fi.</text>
+<rect x="428" y="164" width="364" height="270" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="428" y="164" width="364" height="35" rx="10" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<rect x="428" y="189" width="364" height="10" rx="0" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<text x="440" y="188" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">B. Screens (main.ts)</text>
+<text x="440" y="219" font-size="13" fill="#1d4ed8" font-weight="700" text-anchor="start" data-fit="340">Plain HTML + CSS + DOM, no React</text>
+<circle cx="444" cy="236" r="2.5" fill="#1d4ed8"/>
+<text x="452" y="240" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Home, lobby, game, results</text>
+<circle cx="444" cy="257" r="2.5" fill="#1d4ed8"/>
+<text x="452" y="261" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Share: share menu, then clipboard, then a</text>
+<text x="452" y="279" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">fallback copy</text>
+<circle cx="444" cy="296" r="2.5" fill="#1d4ed8"/>
+<text x="452" y="300" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">QR code drawn with qrcode-generator</text>
+<circle cx="444" cy="317" r="2.5" fill="#1d4ed8"/>
+<text x="452" y="321" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Names are inserted as text, never as HTML</text>
+<circle cx="444" cy="338" r="2.5" fill="#1d4ed8"/>
+<text x="452" y="342" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Keeps the screen awake during a round</text>
+<rect x="436" y="358" width="348" height="68" rx="6" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+<text x="444" y="378" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: four simple screens do not justify a</text>
+<text x="444" y="396" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">framework download, and text-only insertion</text>
+<text x="444" y="414" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">blocks script injection.</text>
+<rect x="809" y="164" width="364" height="270" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="809" y="164" width="364" height="35" rx="10" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<rect x="809" y="189" width="364" height="10" rx="0" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<text x="821" y="188" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">C. Controls (input.ts)</text>
+<text x="821" y="219" font-size="13" fill="#1d4ed8" font-weight="700" text-anchor="start" data-fit="340">Pointer events (touch), keyboard on laptops</text>
+<circle cx="825" cy="236" r="2.5" fill="#1d4ed8"/>
+<text x="833" y="240" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Floating joystick under the left thumb, GRAB and</text>
+<text x="833" y="258" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">HONK on the right</text>
+<circle cx="825" cy="275" r="2.5" fill="#1d4ed8"/>
+<text x="833" y="279" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Sends movement only when it changes, about 16 a</text>
+<text x="833" y="297" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">second at most</text>
+<circle cx="825" cy="314" r="2.5" fill="#1d4ed8"/>
+<text x="833" y="318" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Sends "grab" or "drop", never "toggle"</text>
+<circle cx="825" cy="335" r="2.5" fill="#1d4ed8"/>
+<text x="833" y="339" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Hidden or locked phone sends "stop" at once</text>
+<rect x="817" y="358" width="348" height="68" rx="6" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+<text x="825" y="378" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: sends intent, not position, so a phone</text>
+<text x="825" y="396" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">cannot cheat and a late press cannot do the</text>
+<text x="825" y="414" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">opposite.</text>
+<rect x="1190" y="164" width="364" height="270" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="1190" y="164" width="364" height="35" rx="10" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<rect x="1190" y="189" width="364" height="10" rx="0" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<text x="1202" y="188" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">D. Connection (net.ts)</text>
+<text x="1202" y="219" font-size="13" fill="#1d4ed8" font-weight="700" text-anchor="start" data-fit="340">Browser WebSocket API, JSON messages</text>
+<circle cx="1206" cy="236" r="2.5" fill="#1d4ed8"/>
+<text x="1214" y="240" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Reconnects after 0.4 s, doubling up to 4 s</text>
+<circle cx="1206" cy="257" r="2.5" fill="#1d4ed8"/>
+<text x="1214" y="261" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Reconnects at once when the screen wakes</text>
+<circle cx="1206" cy="278" r="2.5" fill="#1d4ed8"/>
+<text x="1214" y="282" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Pings every 2 s and measures round-trip time</text>
+<circle cx="1206" cy="299" r="2.5" fill="#1d4ed8"/>
+<text x="1214" y="303" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Rejoins with the saved token</text>
+<rect x="1198" y="376" width="348" height="50" rx="6" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+<text x="1206" y="396" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: phones lock and Wi-Fi drops. Rejoining must</text>
+<text x="1206" y="414" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">need no action from the player.</text>
+<text x="800" y="456" font-size="14" fill="#1d4ed8" font-weight="700" text-anchor="middle">every frame:  newest snapshots  →  smooth and predict  →  draw  →  sound and buzz</text>
+<rect x="46" y="468" width="364" height="306" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="46" y="468" width="364" height="35" rx="10" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<rect x="46" y="493" width="364" height="10" rx="0" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<text x="58" y="492" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">E. Game view logic (play.ts)</text>
+<text x="58" y="523" font-size="13" fill="#1d4ed8" font-weight="700" text-anchor="start" data-fit="340">requestAnimationFrame loop</text>
+<circle cx="62" cy="540" r="2.5" fill="#1d4ed8"/>
+<text x="70" y="544" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Keeps the last 30 snapshots and shows others 100</text>
+<text x="70" y="562" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">ms in the past, blending between two</text>
+<circle cx="62" cy="579" r="2.5" fill="#1d4ed8"/>
+<text x="70" y="583" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Predicts your own goose with the same collision</text>
+<text x="70" y="601" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">code as the server, then eases to the server</text>
+<text x="70" y="619" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">position</text>
+<circle cx="62" cy="636" r="2.5" fill="#1d4ed8"/>
+<text x="70" y="640" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Recomputes the dotted trail every 250 ms</text>
+<circle cx="62" cy="657" r="2.5" fill="#1d4ed8"/>
+<text x="70" y="661" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Touches the page only when a value changes</text>
+<rect x="54" y="698" width="348" height="68" rx="6" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+<text x="62" y="718" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: others move smoothly despite jitter, and</text>
+<text x="62" y="736" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">your own goose reacts at once despite network</text>
+<text x="62" y="754" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">delay.</text>
+<rect x="428" y="468" width="364" height="306" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="428" y="468" width="364" height="35" rx="10" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<rect x="428" y="493" width="364" height="10" rx="0" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<text x="440" y="492" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">F. Drawing (render.ts, sprites.ts)</text>
+<text x="440" y="523" font-size="13" fill="#1d4ed8" font-weight="700" text-anchor="start" data-fit="340">Canvas 2D, a tilted 2D view</text>
+<circle cx="444" cy="540" r="2.5" fill="#1d4ed8"/>
+<text x="452" y="544" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Floor drawn once to a hidden canvas, then copied</text>
+<text x="452" y="562" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">each frame</text>
+<circle cx="444" cy="579" r="2.5" fill="#1d4ed8"/>
+<text x="452" y="583" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Only things in view are drawn, far to near</text>
+<circle cx="444" cy="600" r="2.5" fill="#1d4ed8"/>
+<text x="452" y="604" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Pixel density capped at 1.5</text>
+<circle cx="444" cy="621" r="2.5" fill="#1d4ed8"/>
+<text x="452" y="625" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Lite mode (density 1, fewer effects) turns on</text>
+<text x="452" y="643" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">below 28 fps</text>
+<circle cx="444" cy="660" r="2.5" fill="#1d4ed8"/>
+<text x="452" y="664" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">All art is shapes drawn in code; minimap and</text>
+<text x="452" y="682" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">arrows</text>
+<rect x="436" y="698" width="348" height="68" rx="6" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+<text x="444" y="718" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: 2D canvas runs on every phone. WebGL or 3D</text>
+<text x="444" y="736" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">would cost download size and speed for little</text>
+<text x="444" y="754" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">gain here.</text>
+<rect x="809" y="468" width="364" height="306" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="809" y="468" width="364" height="35" rx="10" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<rect x="809" y="493" width="364" height="10" rx="0" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<text x="821" y="492" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">G. Sound (audio.ts, honk-synth.ts)</text>
+<text x="821" y="523" font-size="13" fill="#1d4ed8" font-weight="700" text-anchor="start" data-fit="340">Web Audio API</text>
+<circle cx="825" cy="540" r="2.5" fill="#1d4ed8"/>
+<text x="833" y="544" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">At the first tap, computes three goose voices</text>
+<text x="833" y="562" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">sample by sample</text>
+<circle cx="825" cy="579" r="2.5" fill="#1d4ed8"/>
+<text x="833" y="583" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Other sounds are simple oscillators</text>
+<circle cx="825" cy="600" r="2.5" fill="#1d4ed8"/>
+<text x="833" y="604" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Volume falls with distance; vibrates when you</text>
+<text x="833" y="622" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">are caught</text>
+<rect x="817" y="716" width="348" height="50" rx="6" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+<text x="825" y="736" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: a honk with no download and no licence</text>
+<text x="825" y="754" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">problem. Browsers only allow sound after a tap.</text>
+<rect x="1190" y="468" width="364" height="306" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="1190" y="468" width="364" height="35" rx="10" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<rect x="1190" y="493" width="364" height="10" rx="0" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<text x="1202" y="492" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">H. Stored on the phone</text>
+<text x="1202" y="523" font-size="13" fill="#1d4ed8" font-weight="700" text-anchor="start" data-fit="340">sessionStorage + localStorage</text>
+<circle cx="1206" cy="540" r="2.5" fill="#1d4ed8"/>
+<text x="1214" y="544" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Session token for this tab: survives a reload</text>
+<circle cx="1206" cy="561" r="2.5" fill="#1d4ed8"/>
+<text x="1214" y="565" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Copy in local storage: rescues your goose if the</text>
+<text x="1214" y="583" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">tab was closed</text>
+<circle cx="1206" cy="600" r="2.5" fill="#1d4ed8"/>
+<text x="1214" y="604" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Your name and lite-mode choice</text>
+<rect x="1198" y="716" width="348" height="50" rx="6" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+<text x="1206" y="736" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: no accounts or passwords. A random token is</text>
+<text x="1206" y="754" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">enough to say "this is my goose".</text>
+<line x1="580" y1="796" x2="580" y2="832" stroke="#1f2937" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="1020" y1="832" x2="1020" y2="796" stroke="#1f2937" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="800" y="820" font-size="14" fill="#1f2937" font-weight="700" text-anchor="middle">one WebSocket per phone, both directions</text>
+<rect x="30" y="838" width="1540" height="353" rx="16" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="48" y="870" font-size="23" fill="#c2410c" font-weight="700" text-anchor="start">2 · NETWORK — WebSocket at /ws (ws:// on your laptop, wss:// encrypted when hosted)</text>
+<text x="48" y="893" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="1500">The page itself is fetched over HTTP(S) from the same address. Everything live goes over the one socket as JSON text.</text>
+<rect x="46" y="906" width="364" height="267" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<rect x="46" y="906" width="364" height="35" rx="10" fill="#c2410c" stroke="none" stroke-width="1.5"/>
+<rect x="46" y="931" width="364" height="10" rx="0" fill="#c2410c" stroke="none" stroke-width="1.5"/>
+<text x="58" y="930" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">Phone → Server</text>
+<text x="58" y="961" font-size="13" fill="#c2410c" font-weight="700" text-anchor="start" data-fit="340">small requests; 1 KB maximum</text>
+<circle cx="62" cy="978" r="2.5" fill="#c2410c"/>
+<text x="70" y="982" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">create {name}</text>
+<circle cx="62" cy="999" r="2.5" fill="#c2410c"/>
+<text x="70" y="1003" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">join {code, name, token}</text>
+<circle cx="62" cy="1020" r="2.5" fill="#c2410c"/>
+<text x="70" y="1024" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">watch {code} and view {office} (big screen)</text>
+<circle cx="62" cy="1041" r="2.5" fill="#c2410c"/>
+<text x="70" y="1045" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">input {x, y}</text>
+<circle cx="62" cy="1062" r="2.5" fill="#c2410c"/>
+<text x="70" y="1066" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">act {grab | drop | honk}</text>
+<circle cx="62" cy="1083" r="2.5" fill="#c2410c"/>
+<text x="70" y="1087" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">start, kick {id}, lock {on/off} (host only)</text>
+<circle cx="62" cy="1104" r="2.5" fill="#c2410c"/>
+<text x="70" y="1108" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">ping {n}</text>
+<rect x="428" y="906" width="364" height="267" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<rect x="428" y="906" width="364" height="35" rx="10" fill="#c2410c" stroke="none" stroke-width="1.5"/>
+<rect x="428" y="931" width="364" height="10" rx="0" fill="#c2410c" stroke="none" stroke-width="1.5"/>
+<text x="440" y="930" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">Server → Phone</text>
+<text x="440" y="961" font-size="13" fill="#c2410c" font-weight="700" text-anchor="start" data-fit="340">events when something changes</text>
+<circle cx="444" cy="978" r="2.5" fill="#c2410c"/>
+<text x="452" y="982" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">joined {code, your id, token}</text>
+<circle cx="444" cy="999" r="2.5" fill="#c2410c"/>
+<text x="452" y="1003" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">lobby {players, host, locked, phase}</text>
+<circle cx="444" cy="1020" r="2.5" fill="#c2410c"/>
+<text x="452" y="1024" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">round {roster, round, office, you}</text>
+<circle cx="444" cy="1041" r="2.5" fill="#c2410c"/>
+<text x="452" y="1045" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">s = snapshot, 20 times a second</text>
+<circle cx="444" cy="1062" r="2.5" fill="#c2410c"/>
+<text x="452" y="1066" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">results {scores, awards, standings, champion}</text>
+<circle cx="444" cy="1083" r="2.5" fill="#c2410c"/>
+<text x="452" y="1087" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">error, kicked, replaced, watching, pong</text>
+<rect x="809" y="906" width="364" height="267" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<rect x="809" y="906" width="364" height="35" rx="10" fill="#c2410c" stroke="none" stroke-width="1.5"/>
+<rect x="809" y="931" width="364" height="10" rx="0" fill="#c2410c" stroke="none" stroke-width="1.5"/>
+<text x="821" y="930" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">Inside a snapshot</text>
+<text x="821" y="961" font-size="13" fill="#c2410c" font-weight="700" text-anchor="start" data-fit="340">about 6.9 KB a second per phone (measured)</text>
+<circle cx="825" cy="978" r="2.5" fill="#c2410c"/>
+<text x="833" y="982" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">tm: server time</text>
+<circle cx="825" cy="999" r="2.5" fill="#c2410c"/>
+<text x="833" y="1003" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">g: each goose [id, x, y, facing, flags, carried</text>
+<text x="833" y="1021" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">item, score]</text>
+<circle cx="825" cy="1038" r="2.5" fill="#c2410c"/>
+<text x="833" y="1042" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">h: the staff</text>
+<circle cx="825" cy="1059" r="2.5" fill="#c2410c"/>
+<text x="833" y="1063" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">i: items, only when one changed</text>
+<circle cx="825" cy="1080" r="2.5" fill="#c2410c"/>
+<text x="833" y="1084" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">e: events (honk, startle, score, caught,</text>
+<text x="833" y="1102" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">calendar)</text>
+<circle cx="825" cy="1119" r="2.5" fill="#c2410c"/>
+<text x="833" y="1123" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">me: your tasks, cooldown, streak, progress (only</text>
+<text x="833" y="1141" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">you get this)</text>
+<rect x="1190" y="906" width="364" height="267" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<rect x="1190" y="906" width="364" height="35" rx="10" fill="#c2410c" stroke="none" stroke-width="1.5"/>
+<rect x="1190" y="931" width="364" height="10" rx="0" fill="#c2410c" stroke="none" stroke-width="1.5"/>
+<text x="1202" y="930" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">Why a WebSocket?</text>
+<text x="1202" y="961" font-size="13" fill="#c2410c" font-weight="700" text-anchor="start" data-fit="340">persistent, two-way, low overhead</text>
+<circle cx="1206" cy="978" r="2.5" fill="#c2410c"/>
+<text x="1214" y="982" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">HTTP polling: a new request 20 times a second,</text>
+<text x="1214" y="1000" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">slow and wasteful</text>
+<circle cx="1206" cy="1017" r="2.5" fill="#c2410c"/>
+<text x="1214" y="1021" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Server-sent events: one direction only</text>
+<circle cx="1206" cy="1038" r="2.5" fill="#c2410c"/>
+<text x="1214" y="1042" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">WebRTC: needs signalling and relays, and no</text>
+<text x="1214" y="1060" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">phone should be the referee</text>
+<circle cx="1206" cy="1077" r="2.5" fill="#c2410c"/>
+<text x="1214" y="1081" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Socket.IO: its extras are not needed, and it</text>
+<text x="1214" y="1099" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">adds download size</text>
+<rect x="1198" y="1115" width="348" height="50" rx="6" fill="#ffedd5" stroke="none" stroke-width="1.5"/>
+<text x="1206" y="1135" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: the server must push to everyone many times</text>
+<text x="1206" y="1153" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">a second and hear every thumb at once.</text>
+<line x1="580" y1="1195" x2="580" y2="1231" stroke="#1f2937" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="1020" y1="1231" x2="1020" y2="1195" stroke="#1f2937" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="800" y="1219" font-size="14" fill="#1f2937" font-weight="700" text-anchor="middle">every message passes through these steps</text>
+<rect x="30" y="1237" width="1540" height="276" rx="16" fill="#faf5ff" stroke="#7e22ce" stroke-width="2"/>
+<text x="48" y="1269" font-size="23" fill="#7e22ce" font-weight="700" text-anchor="start">3 · MIDDLEWARE — no framework (no Express, Socket.IO, Redis or message queue)</text>
+<text x="48" y="1292" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="1500">The jobs middleware normally does are a few lines each in src/server/index.ts and lobby.ts. Left to right: the order a connection meets them.</text>
+<rect x="46" y="1305" width="200" height="190" rx="10" fill="#ffffff" stroke="#7e22ce" stroke-width="2"/>
+<rect x="46" y="1305" width="200" height="35" rx="10" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<rect x="46" y="1330" width="200" height="10" rx="0" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<text x="58" y="1329" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">1. Static files</text>
+<text x="58" y="1360" font-size="13" fill="#7e22ce" font-weight="700" text-anchor="start" data-fit="176">node:http</text>
+<circle cx="62" cy="1377" r="2.5" fill="#7e22ce"/>
+<text x="70" y="1381" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Compresses (brotli,</text>
+<text x="70" y="1399" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">gzip) once at start-up,</text>
+<text x="70" y="1417" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">serves from memory</text>
+<circle cx="62" cy="1434" r="2.5" fill="#7e22ce"/>
+<text x="70" y="1438" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Cache and security</text>
+<text x="70" y="1456" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">headers</text>
+<circle cx="62" cy="1473" r="2.5" fill="#7e22ce"/>
+<text x="70" y="1477" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">GET /health for the host</text>
+<line x1="249" y1="1400" x2="261" y2="1400" stroke="#7e22ce" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="264" y="1305" width="200" height="190" rx="10" fill="#ffffff" stroke="#7e22ce" stroke-width="2"/>
+<rect x="264" y="1305" width="200" height="35" rx="10" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<rect x="264" y="1330" width="200" height="10" rx="0" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<text x="276" y="1329" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">2. Socket upgrade</text>
+<text x="276" y="1360" font-size="13" fill="#7e22ce" font-weight="700" text-anchor="start" data-fit="176">ws library, path /ws</text>
+<circle cx="280" cy="1377" r="2.5" fill="#7e22ce"/>
+<text x="288" y="1381" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Turns the HTTP request</text>
+<text x="288" y="1399" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">into a socket</text>
+<circle cx="280" cy="1416" r="2.5" fill="#7e22ce"/>
+<text x="288" y="1420" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Refuses messages over 1</text>
+<text x="288" y="1438" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">KB</text>
+<line x1="467" y1="1400" x2="479" y2="1400" stroke="#7e22ce" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="482" y="1305" width="200" height="190" rx="10" fill="#ffffff" stroke="#7e22ce" stroke-width="2"/>
+<rect x="482" y="1305" width="200" height="35" rx="10" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<rect x="482" y="1330" width="200" height="10" rx="0" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<text x="494" y="1329" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">3. Guard</text>
+<text x="494" y="1360" font-size="13" fill="#7e22ce" font-weight="700" text-anchor="start" data-fit="176">rate limit + validation</text>
+<circle cx="498" cy="1377" r="2.5" fill="#7e22ce"/>
+<text x="506" y="1381" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Over 90 messages a</text>
+<text x="506" y="1399" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">second: disconnected</text>
+<circle cx="498" cy="1416" r="2.5" fill="#7e22ce"/>
+<text x="506" y="1420" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Bad JSON is ignored</text>
+<circle cx="498" cy="1437" r="2.5" fill="#7e22ce"/>
+<text x="506" y="1441" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Types and values</text>
+<text x="506" y="1459" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">checked; names cleaned</text>
+<line x1="685" y1="1400" x2="697" y2="1400" stroke="#7e22ce" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="700" y="1305" width="200" height="190" rx="10" fill="#ffffff" stroke="#7e22ce" stroke-width="2"/>
+<rect x="700" y="1305" width="200" height="35" rx="10" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<rect x="700" y="1330" width="200" height="10" rx="0" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<text x="712" y="1329" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">4. Liveness</text>
+<text x="712" y="1360" font-size="13" fill="#7e22ce" font-weight="700" text-anchor="start" data-fit="176">heartbeat</text>
+<circle cx="716" cy="1377" r="2.5" fill="#7e22ce"/>
+<text x="724" y="1381" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Server pings every 10 s;</text>
+<text x="724" y="1399" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">no reply closes the</text>
+<text x="724" y="1417" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">socket</text>
+<circle cx="716" cy="1434" r="2.5" fill="#7e22ce"/>
+<text x="724" y="1438" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Silent for 5 s: goose</text>
+<text x="724" y="1456" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">stops, drops its item</text>
+<line x1="903" y1="1400" x2="915" y2="1400" stroke="#7e22ce" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="918" y="1305" width="200" height="190" rx="10" fill="#ffffff" stroke="#7e22ce" stroke-width="2"/>
+<rect x="918" y="1305" width="200" height="35" rx="10" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<rect x="918" y="1330" width="200" height="10" rx="0" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<text x="930" y="1329" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">5. Identity</text>
+<text x="930" y="1360" font-size="13" fill="#7e22ce" font-weight="700" text-anchor="start" data-fit="176">random UUID token</text>
+<circle cx="934" cy="1377" r="2.5" fill="#7e22ce"/>
+<text x="942" y="1381" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Token maps to your goose</text>
+<circle cx="934" cy="1398" r="2.5" fill="#7e22ce"/>
+<text x="942" y="1402" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Host-only actions</text>
+<text x="942" y="1420" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">checked</text>
+<circle cx="934" cy="1437" r="2.5" fill="#7e22ce"/>
+<text x="942" y="1441" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Removed tokens banned;</text>
+<text x="942" y="1459" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">lobby can be locked</text>
+<line x1="1121" y1="1400" x2="1133" y2="1400" stroke="#7e22ce" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="1136" y="1305" width="200" height="190" rx="10" fill="#ffffff" stroke="#7e22ce" stroke-width="2"/>
+<rect x="1136" y="1305" width="200" height="35" rx="10" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<rect x="1136" y="1330" width="200" height="10" rx="0" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<text x="1148" y="1329" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">6. Routing</text>
+<text x="1148" y="1360" font-size="13" fill="#7e22ce" font-weight="700" text-anchor="start" data-fit="176">lobby code → Room</text>
+<circle cx="1152" cy="1377" r="2.5" fill="#7e22ce"/>
+<text x="1160" y="1381" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Message goes to your</text>
+<text x="1160" y="1399" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">room and office</text>
+<circle cx="1152" cy="1416" r="2.5" fill="#7e22ce"/>
+<text x="1160" y="1420" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Only your current socket</text>
+<text x="1160" y="1438" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">may act</text>
+<line x1="1339" y1="1400" x2="1351" y2="1400" stroke="#7e22ce" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="1354" y="1305" width="200" height="190" rx="10" fill="#ffffff" stroke="#7e22ce" stroke-width="2"/>
+<rect x="1354" y="1305" width="200" height="35" rx="10" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<rect x="1354" y="1330" width="200" height="10" rx="0" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<text x="1366" y="1329" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">7. Backpressure</text>
+<text x="1366" y="1360" font-size="13" fill="#7e22ce" font-weight="700" text-anchor="start" data-fit="176">on the way out</text>
+<circle cx="1370" cy="1377" r="2.5" fill="#7e22ce"/>
+<text x="1378" y="1381" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">If over 64 KB is still</text>
+<text x="1378" y="1399" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">queued for a slow phone,</text>
+<text x="1378" y="1417" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">skip that snapshot</text>
+<line x1="580" y1="1517" x2="580" y2="1553" stroke="#1f2937" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="1020" y1="1553" x2="1020" y2="1517" stroke="#1f2937" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="800" y="1541" font-size="14" fill="#1f2937" font-weight="700" text-anchor="middle">requests are queued in the game; snapshots come back out</text>
+<rect x="30" y="1559" width="1540" height="539" rx="16" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="48" y="1591" font-size="23" fill="#15803d" font-weight="700" text-anchor="start">4 · BACKEND — one Node 24 process; the only source of truth</text>
+<text x="48" y="1614" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="1500">Node runs the TypeScript directly, so the server has no build step. Libraries: ws. State is held in memory: there is no database.</text>
+<rect x="46" y="1627" width="364" height="249" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="46" y="1627" width="364" height="35" rx="10" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<rect x="46" y="1652" width="364" height="10" rx="0" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<text x="58" y="1651" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">I. Game loop (index.ts)</text>
+<text x="58" y="1682" font-size="13" fill="#15803d" font-weight="700" text-anchor="start" data-fit="340">fixed step: 20 ticks a second</text>
+<circle cx="62" cy="1699" r="2.5" fill="#15803d"/>
+<text x="70" y="1703" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">A timer collects real time and spends it in 50</text>
+<text x="70" y="1721" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">ms steps</text>
+<circle cx="62" cy="1738" r="2.5" fill="#15803d"/>
+<text x="70" y="1742" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">After a stall it drops time instead of racing</text>
+<circle cx="62" cy="1759" r="2.5" fill="#15803d"/>
+<text x="70" y="1763" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Ticks every lobby; an error removes only that</text>
+<text x="70" y="1781" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">lobby</text>
+<circle cx="62" cy="1798" r="2.5" fill="#15803d"/>
+<text x="70" y="1802" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Slowest measured tick: about 14 ms of 50</text>
+<rect x="54" y="1818" width="348" height="50" rx="6" fill="#dcfce7" stroke="none" stroke-width="1.5"/>
+<text x="62" y="1838" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: fixed steps make the rules behave the same</text>
+<text x="62" y="1856" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">on any machine.</text>
+<rect x="428" y="1627" width="364" height="249" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="428" y="1627" width="364" height="35" rx="10" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<rect x="428" y="1652" width="364" height="10" rx="0" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<text x="440" y="1651" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">J. Lobby registry</text>
+<text x="440" y="1682" font-size="13" fill="#15803d" font-weight="700" text-anchor="start" data-fit="340">Map: code → Room</text>
+<circle cx="444" cy="1699" r="2.5" fill="#15803d"/>
+<text x="452" y="1703" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">4-letter codes without vowels</text>
+<circle cx="444" cy="1720" r="2.5" fill="#15803d"/>
+<text x="452" y="1724" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">At most 300 lobbies</text>
+<circle cx="444" cy="1741" r="2.5" fill="#15803d"/>
+<text x="452" y="1745" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Deleted after 10 minutes empty</text>
+<rect x="436" y="1818" width="348" height="50" rx="6" fill="#dcfce7" stroke="none" stroke-width="1.5"/>
+<text x="444" y="1838" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: a Map is all the storage a three-minute</text>
+<text x="444" y="1856" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">game needs.</text>
+<rect x="809" y="1627" width="364" height="249" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="809" y="1627" width="364" height="35" rx="10" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<rect x="809" y="1652" width="364" height="10" rx="0" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<text x="821" y="1651" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">K. Room (lobby.ts)</text>
+<text x="821" y="1682" font-size="13" fill="#15803d" font-weight="700" text-anchor="start" data-fit="340">one per lobby, up to 64 players</text>
+<circle cx="825" cy="1699" r="2.5" fill="#15803d"/>
+<text x="833" y="1703" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Phases: lobby → playing → break (12 s) → done</text>
+<circle cx="825" cy="1720" r="2.5" fill="#15803d"/>
+<text x="833" y="1724" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Host passes on after 8 s away</text>
+<circle cx="825" cy="1741" r="2.5" fill="#15803d"/>
+<text x="833" y="1745" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Late arrivals watch, then join the next round</text>
+<circle cx="825" cy="1762" r="2.5" fill="#15803d"/>
+<text x="833" y="1766" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Sends lobby, round, snapshot and results</text>
+<text x="833" y="1784" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">messages</text>
+<rect x="817" y="1818" width="348" height="50" rx="6" fill="#dcfce7" stroke="none" stroke-width="1.5"/>
+<text x="825" y="1838" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: keeps people and rounds apart from game</text>
+<text x="825" y="1856" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">rules, and is tested with fake sockets.</text>
+<rect x="1190" y="1627" width="364" height="249" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="1190" y="1627" width="364" height="35" rx="10" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<rect x="1190" y="1652" width="364" height="10" rx="0" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<text x="1202" y="1651" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">L. Tournament (tournament.ts)</text>
+<text x="1202" y="1682" font-size="13" fill="#15803d" font-weight="700" text-anchor="start" data-fit="340">pure functions</text>
+<circle cx="1206" cy="1699" r="2.5" fill="#15803d"/>
+<text x="1214" y="1703" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">9 or more players: 3 rounds, offices of up to 8</text>
+<circle cx="1206" cy="1720" r="2.5" fill="#15803d"/>
+<text x="1214" y="1724" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Round 1 random; round 2 mixes strong and weak</text>
+<circle cx="1206" cy="1741" r="2.5" fill="#15803d"/>
+<text x="1214" y="1745" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Round 3: top 8 (or half) in the final</text>
+<circle cx="1206" cy="1762" r="2.5" fill="#15803d"/>
+<text x="1214" y="1766" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Placement points 10, 8, 6, 5, 4, 3, 2, 1; zero</text>
+<text x="1214" y="1784" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">score earns none</text>
+<rect x="1198" y="1818" width="348" height="50" rx="6" fill="#dcfce7" stroke="none" stroke-width="1.5"/>
+<text x="1206" y="1838" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">Why: nobody is knocked out, and offices can be</text>
+<text x="1206" y="1856" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="332">compared fairly.</text>
+<text x="800" y="1899" font-size="17" fill="#15803d" font-weight="700" text-anchor="middle">M. One office, one tick (game.ts): always in this order</text>
+<rect x="46" y="1912" width="200" height="168" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="46" y="1912" width="200" height="35" rx="10" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<rect x="46" y="1937" width="200" height="10" rx="0" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<text x="58" y="1936" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">1. Calendar</text>
+<circle cx="62" cy="1959" r="2.5" fill="#15803d"/>
+<text x="70" y="1963" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Stand-up, lunch rush,</text>
+<text x="70" y="1981" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">coffee, review, crunch</text>
+<circle cx="62" cy="1998" r="2.5" fill="#15803d"/>
+<text x="70" y="2002" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Timers and cooldowns</text>
+<text x="70" y="2020" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">count down</text>
+<line x1="249" y1="1996" x2="261" y2="1996" stroke="#15803d" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="264" y="1912" width="200" height="168" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="264" y="1912" width="200" height="35" rx="10" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<rect x="264" y="1937" width="200" height="10" rx="0" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<text x="276" y="1936" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">2. Honks</text>
+<circle cx="280" cy="1959" r="2.5" fill="#15803d"/>
+<text x="288" y="1963" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Startle geese in a cone</text>
+<circle cx="280" cy="1980" r="2.5" fill="#15803d"/>
+<text x="288" y="1984" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Lure staff</text>
+<circle cx="280" cy="2001" r="2.5" fill="#15803d"/>
+<text x="288" y="2005" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Score in meetings</text>
+<line x1="467" y1="1996" x2="479" y2="1996" stroke="#15803d" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="482" y="1912" width="200" height="168" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="482" y="1912" width="200" height="56" rx="10" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<rect x="482" y="1958" width="200" height="10" rx="0" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<text x="494" y="1936" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">3. Drops, then</text>
+<text x="494" y="1957" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">grabs</text>
+<circle cx="498" cy="1980" r="2.5" fill="#15803d"/>
+<text x="506" y="1984" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">All grabs for one item</text>
+<text x="506" y="2002" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">are settled together</text>
+<circle cx="498" cy="2019" r="2.5" fill="#15803d"/>
+<text x="506" y="2023" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Nearest goose wins;</text>
+<text x="506" y="2041" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">exact tie is random</text>
+<line x1="685" y1="1996" x2="697" y2="1996" stroke="#15803d" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="700" y="1912" width="200" height="168" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="700" y="1912" width="200" height="35" rx="10" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<rect x="700" y="1937" width="200" height="10" rx="0" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<text x="712" y="1936" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">4. Movement</text>
+<circle cx="716" cy="1959" r="2.5" fill="#15803d"/>
+<text x="724" y="1963" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Same collision code as</text>
+<text x="724" y="1981" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">the phone</text>
+<circle cx="716" cy="1998" r="2.5" fill="#15803d"/>
+<text x="724" y="2002" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Carrying slows you</text>
+<line x1="903" y1="1996" x2="915" y2="1996" stroke="#15803d" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="918" y="1912" width="200" height="168" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="918" y="1912" width="200" height="35" rx="10" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<rect x="918" y="1937" width="200" height="10" rx="0" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<text x="930" y="1936" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">5. Banking</text>
+<circle cx="934" cy="1959" r="2.5" fill="#15803d"/>
+<text x="942" y="1963" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Stand still to eat (3</text>
+<text x="942" y="1981" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">s), hide (2 s) or stash</text>
+<text x="942" y="1999" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">(1.5 s)</text>
+<circle cx="934" cy="2016" r="2.5" fill="#15803d"/>
+<text x="942" y="2020" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Score, streak, new task</text>
+<line x1="1121" y1="1996" x2="1133" y2="1996" stroke="#15803d" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="1136" y="1912" width="200" height="168" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="1136" y="1912" width="200" height="35" rx="10" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<rect x="1136" y="1937" width="200" height="10" rx="0" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<text x="1148" y="1936" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">6. Staff</text>
+<circle cx="1152" cy="1959" r="2.5" fill="#15803d"/>
+<text x="1160" y="1963" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Manager, admin,</text>
+<text x="1160" y="1981" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">security, presenter</text>
+<circle cx="1152" cy="1998" r="2.5" fill="#15803d"/>
+<text x="1160" y="2002" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Chase, investigate,</text>
+<text x="1160" y="2020" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">fetch, patrol</text>
+<circle cx="1152" cy="2037" r="2.5" fill="#15803d"/>
+<text x="1160" y="2041" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Paths found on a 40 px</text>
+<text x="1160" y="2059" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">grid</text>
+<line x1="1339" y1="1996" x2="1351" y2="1996" stroke="#15803d" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="1354" y="1912" width="200" height="168" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<rect x="1354" y="1912" width="200" height="35" rx="10" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<rect x="1354" y="1937" width="200" height="10" rx="0" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<text x="1366" y="1936" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="176">7. Items</text>
+<circle cx="1370" cy="1959" r="2.5" fill="#15803d"/>
+<text x="1378" y="1963" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Banked items return</text>
+<text x="1378" y="1981" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">later</text>
+<circle cx="1370" cy="1998" r="2.5" fill="#15803d"/>
+<text x="1378" y="2002" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">Lost ones go home after</text>
+<text x="1378" y="2020" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="164">20 s</text>
+<line x1="580" y1="2102" x2="580" y2="2138" stroke="#1f2937" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="800" y="2126" font-size="14" fill="#1f2937" font-weight="700" text-anchor="middle">imported by both sides, so they cannot disagree</text>
+<rect x="30" y="2144" width="1540" height="176" rx="16" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<text x="48" y="2176" font-size="23" fill="#475569" font-weight="700" text-anchor="start">5 · SHARED CODE — src/shared</text>
+<text x="48" y="2199" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="1500">One copy of the facts, used by the phone and the server.</text>
+<rect x="46" y="2212" width="287" height="90" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<rect x="46" y="2212" width="287" height="35" rx="10" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="46" y="2237" width="287" height="10" rx="0" fill="#475569" stroke="none" stroke-width="1.5"/>
+<text x="58" y="2236" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="263">constants.ts</text>
+<circle cx="62" cy="2259" r="2.5" fill="#475569"/>
+<text x="70" y="2263" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Speeds, points, timings, calendar,</text>
+<text x="70" y="2281" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">limits</text>
+<rect x="351" y="2212" width="287" height="90" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<rect x="351" y="2212" width="287" height="35" rx="10" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="351" y="2237" width="287" height="10" rx="0" fill="#475569" stroke="none" stroke-width="1.5"/>
+<text x="363" y="2236" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="263">map.ts</text>
+<circle cx="367" cy="2259" r="2.5" fill="#475569"/>
+<text x="375" y="2263" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Walls, furniture, nests, hiding</text>
+<text x="375" y="2281" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">spots, spawn points</text>
+<rect x="656" y="2212" width="287" height="90" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<rect x="656" y="2212" width="287" height="35" rx="10" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="656" y="2237" width="287" height="10" rx="0" fill="#475569" stroke="none" stroke-width="1.5"/>
+<text x="668" y="2236" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="263">physics.ts</text>
+<circle cx="672" cy="2259" r="2.5" fill="#475569"/>
+<text x="680" y="2263" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Moving a circle and sliding along</text>
+<text x="680" y="2281" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">walls: server moves, phone predicts</text>
+<rect x="962" y="2212" width="287" height="90" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<rect x="962" y="2212" width="287" height="35" rx="10" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="962" y="2237" width="287" height="10" rx="0" fill="#475569" stroke="none" stroke-width="1.5"/>
+<text x="974" y="2236" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="263">nav.ts</text>
+<circle cx="978" cy="2259" r="2.5" fill="#475569"/>
+<text x="986" y="2263" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Path finding: staff walk with it,</text>
+<text x="986" y="2281" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">phones draw the trail with it</text>
+<rect x="1267" y="2212" width="287" height="90" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<rect x="1267" y="2212" width="287" height="35" rx="10" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="1267" y="2237" width="287" height="10" rx="0" fill="#475569" stroke="none" stroke-width="1.5"/>
+<text x="1279" y="2236" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="263">protocol.ts</text>
+<circle cx="1283" cy="2259" r="2.5" fill="#475569"/>
+<text x="1291" y="2263" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">The type of every message, checked at</text>
+<text x="1291" y="2281" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">compile time on both ends</text>
+<rect x="30" y="2340" width="1540" height="222" rx="16" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="48" y="2372" font-size="23" fill="#0f766e" font-weight="700" text-anchor="start">6 · QUALITY AND HOSTING</text>
+<text x="48" y="2395" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="1500">How it is checked and how it goes live.</text>
+<rect x="46" y="2408" width="364" height="136" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<rect x="46" y="2408" width="364" height="35" rx="10" fill="#0f766e" stroke="none" stroke-width="1.5"/>
+<rect x="46" y="2433" width="364" height="10" rx="0" fill="#0f766e" stroke="none" stroke-width="1.5"/>
+<text x="58" y="2432" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">Automated tests</text>
+<text x="58" y="2463" font-size="13" fill="#0f766e" font-weight="700" text-anchor="start" data-fit="340">node:test, 25 tests</text>
+<circle cx="62" cy="2480" r="2.5" fill="#0f766e"/>
+<text x="70" y="2484" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Grab races, honks, scoring, banking</text>
+<circle cx="62" cy="2501" r="2.5" fill="#0f766e"/>
+<text x="70" y="2505" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Lobby, reconnect, tournament splits</text>
+<circle cx="62" cy="2522" r="2.5" fill="#0f766e"/>
+<text x="70" y="2526" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Whole rounds of random play</text>
+<rect x="428" y="2408" width="364" height="136" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<rect x="428" y="2408" width="364" height="35" rx="10" fill="#0f766e" stroke="none" stroke-width="1.5"/>
+<rect x="428" y="2433" width="364" height="10" rx="0" fill="#0f766e" stroke="none" stroke-width="1.5"/>
+<text x="440" y="2432" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">Load test</text>
+<text x="440" y="2463" font-size="13" fill="#0f766e" font-weight="700" text-anchor="start" data-fit="340">scripts/loadtest.ts</text>
+<circle cx="444" cy="2480" r="2.5" fill="#0f766e"/>
+<text x="452" y="2484" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">64 bot phones play a full tournament</text>
+<circle cx="444" cy="2501" r="2.5" fill="#0f766e"/>
+<text x="452" y="2505" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">20 snapshots a second to every phone</text>
+<rect x="809" y="2408" width="364" height="136" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<rect x="809" y="2408" width="364" height="35" rx="10" fill="#0f766e" stroke="none" stroke-width="1.5"/>
+<rect x="809" y="2433" width="364" height="10" rx="0" fill="#0f766e" stroke="none" stroke-width="1.5"/>
+<text x="821" y="2432" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">Hosting</text>
+<text x="821" y="2463" font-size="13" fill="#0f766e" font-weight="700" text-anchor="start" data-fit="340">GitHub → Render (render.yaml)</text>
+<circle cx="825" cy="2480" r="2.5" fill="#0f766e"/>
+<text x="833" y="2484" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Build: npm ci, then vite build</text>
+<circle cx="825" cy="2501" r="2.5" fill="#0f766e"/>
+<text x="833" y="2505" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Start: node src/server/index.ts</text>
+<circle cx="825" cy="2522" r="2.5" fill="#0f766e"/>
+<text x="833" y="2526" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">One service gives one link for page and socket</text>
+<rect x="1190" y="2408" width="364" height="136" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<rect x="1190" y="2408" width="364" height="35" rx="10" fill="#0f766e" stroke="none" stroke-width="1.5"/>
+<rect x="1190" y="2433" width="364" height="10" rx="0" fill="#0f766e" stroke="none" stroke-width="1.5"/>
+<text x="1202" y="2432" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">Why not serverless?</text>
+<circle cx="1206" cy="2455" r="2.5" fill="#0f766e"/>
+<text x="1214" y="2459" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">A game needs one long-lived process that holds</text>
+<text x="1214" y="2477" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">the room and ticks 20 times a second.</text>
+<text x="1214" y="2495" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">Short-lived functions cannot do that on their</text>
+<text x="1214" y="2513" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">own.</text>
+<rect x="30" y="2582" width="1540" height="299" rx="16" fill="#fff1f2" stroke="#be123c" stroke-width="2"/>
+<text x="48" y="2614" font-size="23" fill="#be123c" font-weight="700" text-anchor="start">7 · FOUR JOURNEYS THROUGH THE SYSTEM</text>
+<text x="48" y="2637" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="1500">Follow each one from top to bottom.</text>
+<rect x="46" y="2650" width="364" height="213" rx="10" fill="#ffffff" stroke="#be123c" stroke-width="2"/>
+<rect x="46" y="2650" width="364" height="35" rx="10" fill="#be123c" stroke="none" stroke-width="1.5"/>
+<rect x="46" y="2675" width="364" height="10" rx="0" fill="#be123c" stroke="none" stroke-width="1.5"/>
+<text x="58" y="2674" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">Joining</text>
+<text x="70" y="2701" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">1. Open the link; the server sends the page</text>
+<text x="70" y="2722" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">2. Type a name; the socket opens</text>
+<text x="70" y="2743" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">3. join {code, name}</text>
+<text x="70" y="2764" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">4. Server replies joined (with token) and lobby</text>
+<text x="70" y="2785" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">5. Host taps Start</text>
+<text x="70" y="2806" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">6. round, then snapshots 20 times a second</text>
+<rect x="428" y="2650" width="364" height="213" rx="10" fill="#ffffff" stroke="#be123c" stroke-width="2"/>
+<rect x="428" y="2650" width="364" height="35" rx="10" fill="#be123c" stroke="none" stroke-width="1.5"/>
+<rect x="428" y="2675" width="364" height="10" rx="0" fill="#be123c" stroke="none" stroke-width="1.5"/>
+<text x="440" y="2674" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">Two geese grab one laptop</text>
+<text x="452" y="2701" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">1. Both phones send act grab</text>
+<text x="452" y="2722" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">2. Both wait in a queue for the next tick (under</text>
+<text x="452" y="2740" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">50 ms)</text>
+<text x="452" y="2761" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">3. Nearest goose wins; tie is random</text>
+<text x="452" y="2782" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">4. Item marked held, so the other claim fails</text>
+<text x="452" y="2803" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">5. Both phones get the same snapshot</text>
+<text x="452" y="2824" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">6. No locks needed: one thread runs the game</text>
+<rect x="809" y="2650" width="364" height="213" rx="10" fill="#ffffff" stroke="#be123c" stroke-width="2"/>
+<rect x="809" y="2650" width="364" height="35" rx="10" fill="#be123c" stroke="none" stroke-width="1.5"/>
+<rect x="809" y="2675" width="364" height="10" rx="0" fill="#be123c" stroke="none" stroke-width="1.5"/>
+<text x="821" y="2674" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">A phone loses signal</text>
+<text x="833" y="2701" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">1. Silent for 5 s, or the socket closes</text>
+<text x="833" y="2722" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">2. Goose drops its item and fades; staff ignore</text>
+<text x="833" y="2740" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">it</text>
+<text x="833" y="2761" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">3. Phone keeps retrying</text>
+<text x="833" y="2782" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">4. join {code, token}</text>
+<text x="833" y="2803" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">5. Same goose and score; items are resent</text>
+<text x="833" y="2824" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">6. If it was the host, another takes over after</text>
+<text x="833" y="2842" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">8 s</text>
+<rect x="1190" y="2650" width="364" height="213" rx="10" fill="#ffffff" stroke="#be123c" stroke-width="2"/>
+<rect x="1190" y="2650" width="364" height="35" rx="10" fill="#be123c" stroke="none" stroke-width="1.5"/>
+<rect x="1190" y="2675" width="364" height="10" rx="0" fill="#be123c" stroke="none" stroke-width="1.5"/>
+<text x="1202" y="2674" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="340">The whole office plays</text>
+<text x="1214" y="2701" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">1. Same link; up to 64 join</text>
+<text x="1214" y="2722" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">2. Offices of up to 8 run at once</text>
+<text x="1214" y="2743" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">3. Results, 12 s break</text>
+<text x="1214" y="2764" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">4. Offices re-mixed for round 2</text>
+<text x="1214" y="2785" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">5. Final for the top players while the rest play</text>
+<text x="1214" y="2806" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="328">6. Champion announced; host can restart</text>
+<rect x="30" y="2901" width="1540" height="194" rx="16" fill="#fefce8" stroke="#854d0e" stroke-width="2"/>
+<text x="48" y="2933" font-size="23" fill="#854d0e" font-weight="700" text-anchor="start">8 · LIMITS, AND WHAT WOULD COME NEXT</text>
+<text x="48" y="2956" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="1500">Honest answers to "what happens if…"</text>
+<rect x="46" y="2969" width="287" height="108" rx="10" fill="#ffffff" stroke="#854d0e" stroke-width="2"/>
+<rect x="46" y="2969" width="287" height="35" rx="10" fill="#854d0e" stroke="none" stroke-width="1.5"/>
+<rect x="46" y="2994" width="287" height="10" rx="0" fill="#854d0e" stroke="none" stroke-width="1.5"/>
+<text x="58" y="2993" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="263">Server restarts</text>
+<circle cx="62" cy="3016" r="2.5" fill="#854d0e"/>
+<text x="70" y="3020" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Every lobby in progress is lost.</text>
+<text x="70" y="3038" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Next: keep results in a small</text>
+<text x="70" y="3056" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">database.</text>
+<rect x="351" y="2969" width="287" height="108" rx="10" fill="#ffffff" stroke="#854d0e" stroke-width="2"/>
+<rect x="351" y="2969" width="287" height="35" rx="10" fill="#854d0e" stroke="none" stroke-width="1.5"/>
+<rect x="351" y="2994" width="287" height="10" rx="0" fill="#854d0e" stroke="none" stroke-width="1.5"/>
+<text x="363" y="2993" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="263">More than one server</text>
+<circle cx="367" cy="3016" r="2.5" fill="#854d0e"/>
+<text x="375" y="3020" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Not supported. Next: send each lobby</text>
+<text x="375" y="3038" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">code to one instance, sharing nothing</text>
+<text x="375" y="3056" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">else.</text>
+<rect x="656" y="2969" width="287" height="108" rx="10" fill="#ffffff" stroke="#854d0e" stroke-width="2"/>
+<rect x="656" y="2969" width="287" height="35" rx="10" fill="#854d0e" stroke="none" stroke-width="1.5"/>
+<rect x="656" y="2994" width="287" height="10" rx="0" fill="#854d0e" stroke="none" stroke-width="1.5"/>
+<text x="668" y="2993" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="263">Faster connections</text>
+<circle cx="672" cy="3016" r="2.5" fill="#854d0e"/>
+<text x="680" y="3020" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">A slight edge in a tie. Rewinding</text>
+<text x="680" y="3038" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">time to compensate is not worth it</text>
+<text x="680" y="3056" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">here.</text>
+<rect x="962" y="2969" width="287" height="108" rx="10" fill="#ffffff" stroke="#854d0e" stroke-width="2"/>
+<rect x="962" y="2969" width="287" height="35" rx="10" fill="#854d0e" stroke="none" stroke-width="1.5"/>
+<rect x="962" y="2994" width="287" height="10" rx="0" fill="#854d0e" stroke="none" stroke-width="1.5"/>
+<text x="974" y="2993" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="263">Cheating</text>
+<circle cx="978" cy="3016" r="2.5" fill="#854d0e"/>
+<text x="986" y="3020" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Phones cannot set position or score.</text>
+<text x="986" y="3038" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">A script could still play for</text>
+<text x="986" y="3056" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">someone.</text>
+<rect x="1267" y="2969" width="287" height="108" rx="10" fill="#ffffff" stroke="#854d0e" stroke-width="2"/>
+<rect x="1267" y="2969" width="287" height="35" rx="10" fill="#854d0e" stroke="none" stroke-width="1.5"/>
+<rect x="1267" y="2994" width="287" height="10" rx="0" fill="#854d0e" stroke="none" stroke-width="1.5"/>
+<text x="1279" y="2993" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" data-fit="263">Not yet measured</text>
+<circle cx="1283" cy="3016" r="2.5" fill="#854d0e"/>
+<text x="1291" y="3020" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Frame rate on real low-end phones.</text>
+<text x="1291" y="3038" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">Tested so far with up to 64 players,</text>
+<text x="1291" y="3056" font-size="13" fill="#1f2937" font-weight="400" text-anchor="start" data-fit="251">on one laptop.</text></svg>
