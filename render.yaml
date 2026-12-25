@@ -3,6 +3,8 @@ services:
     name: honk-inc
     runtime: node
     plan: free
+    # Closest region to players in India; it cannot be changed after the service is created.
+    region: singapore
     buildCommand: npm ci --include=dev && npm run build
     startCommand: npm start
     healthCheckPath: /health
